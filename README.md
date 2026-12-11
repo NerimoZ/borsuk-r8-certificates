@@ -4,6 +4,8 @@ The paper gives a sharp nine-part bound for every positive-diameter set with at 
 
 Other nine-part results cover positive-diameter subsets of the first E₈ shell, subsets of the usual E₈ lattice of positive squared diameter at most four, full conjugacy orbits of nonzero traceless Hermitian 3 × 3 matrices in the Frobenius norm, and three-distance sets with nine diameter anchors. Seven diameter anchors suffice when the squared distances are proportional to 2, 4 and 6. The unrestricted problem in dimension eight remains open in this work.
 
+Astra 6.2 and I developed this work together. The release includes two reproducible Python verifiers. The second reconstructs the basis classes and candidate pools independently and checks the witnesses exported by the first. The accompanying Lean file was checked with Lean 4.19.0 and mathlib v4.19.0. It covers five explicit pool colorings and selected lemmas.
+
 ## Files
 
 | File | Contents |

@@ -4,7 +4,7 @@
 
 Throughout, a partition may use fewer than nine nonempty parts. Every strict diameter assertion assumes that the set has positive diameter. In particular the zero Hermitian matrix has a singleton orbit and falls outside this convention. The root-shell result permits arbitrary deletions and a newly computed diameter. For a full unitary orbit the diameter refers to that orbit. The ambient Euclidean norm on Hermitian matrices is the Frobenius norm.
 
-Two-distance sets can have a large Borsuk number in higher dimensions, as Bondarenko demonstrated in dimension 65 [1]. The result here concerns dimension eight and makes no priority claim. The proof includes Gallai's critical-graph argument [2] and the matching criterion of Tutte [3]. Two integer configurations on 28 points have exact nine-part diameter ratios exceeding 0.9260. The refined configuration reaches 0.9261115059. Its diameter graph is two-colorable. The second finite census uses nauty's generator [4] and an independent graph isomorphism implementation [5].
+Two-distance sets can have a large Borsuk number in higher dimensions, as Bondarenko demonstrated in dimension 65 [1]. In 2025 Musin [9] described the two-distance problem as open for $4\le d\le63$. The result here concerns dimension eight and makes no priority claim. The proof includes Gallai's critical-graph argument [2] and the matching criterion of Tutte [3]. Two integer configurations on 28 points have exact nine-part diameter ratios exceeding 0.9260. The refined configuration reaches 0.9261115059. Its diameter graph is two-colorable. The second finite census uses nauty's generator [4] and an independent graph isomorphism implementation [5].
 
 ## Diameter graphs and the uniform gap
 
@@ -26,13 +26,13 @@ For infinite $X$, use the graph $G_r$ with edges at distances greater than $r$. 
 
 **Theorem.** If the distances between distinct points of a positive-diameter set in real dimension at most eight take at most two values, its diameter graph is nine-colorable. Such a set is finite, so the nine parts have strictly smaller diameter. The result allows arbitrary diameter graphs, noncospherical configurations, and arbitrary deletions that leave at most two distances.
 
-For a set with two squared distances, scale them to $t-1,t$, with $t>1$, and write $H$ for the near-distance graph and $G=\overline H$ for the far-distance graph. We first give the size and critical-graph arguments. Then we check the one remaining ratio using a finite enumeration entirely in dimension eight or below.
+For a set with two squared distances, scale them to $t-1,t$, with $t>1$, and write $H$ for the near-distance graph and $G=\overline H$ for the far-distance graph. We first give the size and critical-graph arguments. Then we check the one remaining ratio using a finite enumeration entirely in dimension eight or below. Larman, Rogers and Seidel [6] obtained an integrality condition on the ratio of squared distances for sufficiently large two-distance sets.
 
 **Size bound.** Every finite subset of such a set has at most 45 points. Otherwise there are nonzero real coefficients $c_i$ with $\sum_i c_i f(x_i)=0$ for every polynomial of degree at most two, a space of dimension $\binom{10}{2}=45$. Use the bivariate polynomial
 $$
 F(x,y)=(\|x-y\|^2-t)(\|x-y\|^2-t+1).
 $$
-Each term has total degree at most four and therefore degree at most two in at least one of its arguments. Summing $c_i c_jF(x_i,x_j)$ gives zero by the moment conditions, but also $t(t-1)\sum c_i^2>0$ since the off-diagonal entries vanish. This proves the bound and rules out infinite two-distance sets. An equidistant set has at most nine members because a regular simplex is affinely independent.
+Each term has total degree at most four and therefore degree at most two in at least one of its arguments. Summing $c_i c_jF(x_i,x_j)$ gives zero by the moment conditions, but also $t(t-1)\sum c_i^2>0$ since the off-diagonal entries vanish. This proves the bound and rules out infinite two-distance sets. An equidistant set has at most nine members because a regular simplex is affinely independent. The bound of 45 is the eight-dimensional case of Blokhuis’s cardinality bound [7]. Lisoněk attained it with an explicit two-distance set [8, Theorem 4.5].
 
 **Critical-graph lemma (Gallai).** If a finite vertex-critical $k$-chromatic graph has connected complement, then it has at least $2k-1$ vertices. Here vertex-critical means that deleting any one vertex reduces the chromatic number. We include a proof to specify the only graph decomposition used below.
 
@@ -111,7 +111,7 @@ For each basis, put the origin at its first vertex. Let $a_0,\ldots,a_{b-1}$ ind
 
 Fix one maximizing basis in the actual configuration. A far clique is a regular simplex and is affinely independent, so a maximum clique extends to a basis even in lower dimension. For any point outside the fixed basis, replacing vertex $i$ preserves affine independence exactly when its barycentric coefficient at $i$ is nonzero: in homogeneous affine coordinates the replacement multiplies the basis determinant by that coefficient. The replacement deletes exactly the old far degree of $i$ and adds exactly the number of the new point's far neighbors in the remaining basis. Its largest clique is the maximum of the old remaining clique number and one plus the clique number among those neighbors. An actual point may produce neither a clique larger than the global maximum nor an equal-clique replacement with more edges. Ties in either optimization leave the argument valid for each maximizing basis separately. A relabeling of a basis permutes its distance words; the distance-preserving correspondence extends to an isometry of the two affine spans. Thus all points of the same actual configuration survive together for one fixed representative.
 
-The surviving pool includes every point that can coexist in $X$ with this optimal basis. Color the whole pool, even when some candidate pairs cannot coexist. Only an edge of squared length exactly four receives a color constraint. For records $(s,w)$, $(s',w')$ that length test is $(s+s')\Delta-2w^\top A w'=4\Delta$. Passing this stronger coloring test suffices for every admissible selection of points from the pool.
+The vertices of $B$ are included in the pool separately. Each has squared distance zero to itself, so the words over $\{2,4\}$ enumerate only additional points. If $X$ has no pair at squared distance four, all its nonzero squared distances equal two. Its points then form a regular simplex with at most nine vertices, and singleton parts suffice. The surviving pool includes every point that can coexist in $X$ with this optimal basis. Color the whole pool, even when some candidate pairs cannot coexist. Only an edge of squared length exactly four receives a color constraint. For records $(s,w)$, $(s',w')$ that length test is $(s+s')\Delta-2w^\top A w'=4\Delta$. Passing this stronger coloring test suffices for every admissible selection of points from the pool.
 
 For example, the 144 candidates for the regular nine-vertex basis have pairwise squared distances 1, 2, 3 and 4, with respective counts 1,800, 5,112, 2,520 and 864. The 59-candidate pool even contains pairs at squared distance six. These are ambient candidate pools. A subset with squared distances two and four inherits the coloring on its distance-four edges; distinct same-colored points within that subset have squared distance two. A pool of more than 45 vertices could not itself be a two-distance set in this dimension by the size bound.
 
@@ -123,7 +123,7 @@ The lattice is additive. For an integral lattice vector the sum of the squares h
 
 ## Subsets of the first $E_8$ root shell
 
-Use eight coordinates indexed by the three-bit strings $i\in\mathbb F_2^3$. Take the 16 vectors $\pm2e_i$. For each of the 14 affine planes $P=\{i:a\cdot i=b\}$, $a\ne0$, take all 16 sign assignments to the four coordinates in $P$, with zeros elsewhere. These 240 vectors have squared norm four. This is a uniformly rescaled $E_8$ first shell. In the usual coordinates with roots $\pm e_i\pm e_j$ and even-parity half-sign vectors, the map on each coordinate pair is $(x,y)\mapsto(x+y,x-y)$. The verifier compares the two entire sets.
+Use eight coordinates indexed by the three-bit strings $i\in\mathbb F_2^3$. Take the 16 vectors $\pm2e_i$. For each of the 14 affine planes $P=\{i:a\cdot i=b\}$, $a\ne0$, take all 16 sign assignments to the four coordinates in $P$, with zeros elsewhere. These 240 vectors have squared norm four. Section 2 uses the usual $E_8$ normalization with minimum squared norm two. The coordinate map below multiplies lengths by $\sqrt{2}$ and squared lengths by two, so the roots here have Euclidean norm two (squared norm four). In the usual coordinates with roots $\pm e_i\pm e_j$ and even-parity half-sign vectors, the map on each coordinate pair is $(x,y)\mapsto(x+y,x-y)$. The verifier compares the two entire sets.
 
 Let $S$ be any selection of at least two roots. Its diameter is determined by its smallest inner product $m$, since $\|r-s\|^2=8-2r\cdot s$. The unordered inner products on the full shell have the following exact multiplicities.
 
@@ -153,7 +153,7 @@ Each leaf provides a nine-coloring of its entire pool in which orthogonal roots 
 
 This completes the $m=0$ case. The conclusion applies to arbitrary signs and deletions of first-shell roots, even when deleting points changes the diameter.
 
-**Corollary for arbitrary binary codes.** Every subset of the ordinary Euclidean cube $\{0,1\}^8$ can be partitioned into at most nine smaller-diameter parts when its diameter is positive. Its squared distances are Hamming distances. If the largest Hamming distance is odd, parity of Hamming weight gives two colors. If it is even, every diameter edge stays within a parity class. After translation by $-\tfrac12\mathbf1$, the even vertices are half-sign $E_8$ roots. Flipping the first coordinate sign sends the odd vertices into the same shell by an isometry. Within each parity class, a subset attaining the global diameter can be colored by the root result. A parity class of smaller diameter takes one color. Reuse the same palette across both classes. The verifier checks the two embeddings and parity on all 32,640 pairs of cube vertices.
+**Corollary for arbitrary binary codes.** Every subset of the ordinary Euclidean cube $\{0,1\}^8$ can be partitioned into at most nine smaller-diameter parts when its diameter is positive. Its squared distances are Hamming distances. If the largest Hamming distance is odd, parity of Hamming weight gives two colors. If it is even, every diameter edge stays within a parity class. After translation by $-\tfrac12\mathbf1$, the even vertices are half-sign $E_8$ roots. Flipping the first coordinate sign sends the odd vertices into the same shell by an isometry. Within each parity class, a subset attaining the global diameter can be colored by the root result. A parity class of smaller diameter takes one color. Reuse the same palette across both classes. The verifier checks the two embeddings and parity on all 32,640 pairs of cube vertices. Ziegler [11] proved the cube result through $d=9$. Batmanov and Voronov [12] treated $d=10$ in 2025 and extended their result to $d=11$ in the 2026 revision.
 
 ## The complex projective plane in eight real coordinates
 
@@ -163,7 +163,7 @@ $$
  \|Q_z-Q_w\|_F^2=2(1-|\langle z,w\rangle|^2).
 $$
 
-The full projector orbit has diameter $\sqrt2$, attained exactly at orthogonal lines. The following explicit nine caps cover all the lines with a uniform diameter gap.
+OpenAI [10] used the real rank-one projectors on $\mathbb R^4$, a copy of $\mathbb{RP}^3$ in a nine-dimensional affine space with the Frobenius norm, to disprove the ten-part bound there. Here the complex projector orbit has diameter $\sqrt2$, attained exactly at orthogonal lines. The following explicit nine caps cover all the lines with a uniform diameter gap.
 
 Let $\omega=e^{2\pi i/3}$, use indices modulo three and set
 
@@ -594,12 +594,26 @@ The accompanying Lean file proves the spectral polynomial identities and endpoin
 
 ## References
 
-[1] A. Bondarenko, *On Borsuk’s conjecture for two-distance sets*, Discrete & Computational Geometry 51 (2014), 509–515. [DOI](https://doi.org/10.1007/s00454-014-9579-4)
+[1] A. Bondarenko, *On Borsuk’s conjecture for two-distance sets*, Discrete & Computational Geometry 51 (2014), 509–515. <https://doi.org/10.1007/s00454-014-9579-4>
 
-[2] T. Gallai, *Kritische Graphen II*, Publ. Math. Inst. Hungar. Acad. Sci. 8 (1963), 373–395.
+[2] T. Gallai, *Kritische Graphen II*, Publ. Math. Inst. Hungar. Acad. Sci. 8 (1963), 373–395. <https://real.mtak.hu/201455/>
 
-[3] W. T. Tutte, *The factorization of linear graphs*, Journal of the London Mathematical Society s1-22 (1947), 107–111. [DOI](https://doi.org/10.1112/jlms/s1-22.2.107)
+[3] W. T. Tutte, *The factorization of linear graphs*, Journal of the London Mathematical Society s1-22 (1947), 107–111. <https://doi.org/10.1112/jlms/s1-22.2.107>
 
-[4] B. D. McKay and A. Piperno, *nauty and Traces*. The independent enumeration uses the graph generator distributed with nauty 2.8.9. [Project and manual](https://pallini.di.uniroma1.it/)
+[4] B. D. McKay and A. Piperno, *nauty and Traces*. The independent enumeration uses the graph generator distributed with nauty 2.8.9. <https://pallini.di.uniroma1.it/>
 
-[5] The igraph development team, *Isomorphism*, C library reference manual, section on Bliss canonical permutations. [Documentation](https://igraph.org/c/html/main/igraph-Isomorphism.html)
+[5] The igraph development team, *Isomorphism*, C library reference manual, section on Bliss canonical permutations. <https://igraph.org/c/html/main/igraph-Isomorphism.html>
+
+[6] D. G. Larman, C. A. Rogers and J. J. Seidel, *On two-distance sets in Euclidean space*, Bulletin of the London Mathematical Society 9 (1977), 261–267. <https://doi.org/10.1112/blms/9.3.261>
+
+[7] A. Blokhuis, *A new upper bound for the cardinality of 2-distance sets in Euclidean space*, Annals of Discrete Mathematics 20 (1984), 65–66. <https://doi.org/10.1016/S0304-0208(08)72809-3>
+
+[8] P. Lisoněk, *New maximal two-distance sets*, Journal of Combinatorial Theory, Series A 77 (1997), 318–338. <https://doi.org/10.1006/jcta.1997.2749>
+
+[9] O. R. Musin, *Borsuk’s conjecture for two-distance sets and its equivalent formulation for graphs*, [arXiv:2511.03668v2](https://arxiv.org/abs/2511.03668v2) (2025).
+
+[10] OpenAI, [*A nine-dimensional counterexample to Borsuk’s covering assertion*](https://github.com/openai/math/blob/main/preprints/A-nine-dimensional-counterexample-to-Borsuks-covering-assertion-September-23-2026/paper.pdf), preprint (September 23, 2026). <https://github.com/openai/math>
+
+[11] G. M. Ziegler, *Coloring Hamming graphs, optimal binary codes, and the 0/1-Borsuk problem in low dimensions*, Computational Discrete Mathematics, Lecture Notes in Computer Science 2122 (2001), 159–171. <https://doi.org/10.1007/3-540-45506-X_12>
+
+[12] I. Batmanov and V. Voronov, *The Borsuk problem for subsets of the vertices of the Boolean cube in dimensions 10 and 11*, [arXiv:2504.01233v2](https://arxiv.org/abs/2504.01233v2) (2025, revised November 2026).
