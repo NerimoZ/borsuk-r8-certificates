@@ -1,0 +1,91 @@
+Borsuk R8 verifier outputs | 11 December 2026
+
+Environment
+Lean (version 4.19.0, x86_64-unknown-linux-gnu, commit 6caaee842e94, Release)
+mathlib v4.19.0 at c44e0c8ee63ca166450922a373c7409c5d26b00b
+nauty geng 2.8.9
+python 3.12.16
+numpy 2.3.5
+igraph 1.0.0
+python-flint 0.9.0
+scipy 1.17.0
+sympy 1.14.0
+
+Primary Python verifier | exit 0
+E8: 240 roots, 28680 pairs, 255 axis sets, 5 orbit splits, 14 verified leaf colorings.
+Binary cube: both parity embeddings and all 32640 vertex pairs verified.
+Codes: 200787 binary four-dimensional subspaces, 30 exceptional; 212 ternary subspaces.
+Projectors: all 36 Hesse simplex distances 3/2 squared, rank 8; nine-cap inequalities pass.
+Clifford torus: cosine identity and nine-rectangle squared diameter bound 15/8 verified.
+Topology: sharp squared threshold 4/5; two orthogonal 4-simplices, rank 8, all 45 pairs.
+Pentagon join: rank-eight construction, 15 vertices, clique 6, chromatic number 9;
+  90 extensions, 4005 new-new pairs, 1350 largest pairs, six-color certificate.
+Unequal edge coefficients: 124 points, 7626 pairs, 31 new unit contacts, exactly nine colors.
+Strongly regular diameter graphs of two-distance sets: all 7 parameter rows excluded;
+  positive root diagrams through rank 8, 19355 cubic neighborhoods, and both line graphs checked.
+General two-distance sets: 8210 affine bases checked; largest pool 144 vertices.
+  Triangle-free bases: 198; pools of at most nine: 846; greedy: 7162; supplied: 4.
+Three-distance sets with a regular diameter 8-simplex: 1485 pairs of profiles checked;
+  2445 exact polynomial sign intervals and the coloring of 126 five-subsets passed.
+Squared distances 2, 4, 6 with eight diametral anchors: all nine height pools passed;
+  the largest has 3872 possible positions including the anchors.
+Squared distances 2, 4, 6 with seven diametral anchors: all 262 nonplanar pools
+  and the 42-point planar pool passed. The largest nonplanar pool has 2213 points.
+28 integer points: exact nine-part squared bottleneck 857606308611, diameter squared
+  1000001796601. The threshold graph needs ten colors; the diameter graph needs two.
+Cyclic clique construction: Lorentz dimension identities checked for 330 size patterns, and both determinant identities passed.
+Full threshold graph: 719 exact graph states exclude a realization by diameter pairs.
+Surviving 28-vertex target: clique number 7, chromatic number 10, all 234 edges critical.
+Refined integer coordinates: the shortest of the 234 prescribed pairs exactly matches
+  the optimal nine-part diameter, between 0.92611150 and 0.92611151 of the diameter.
+All partial-result certificates passed. The ten-part goal remains open in this work.
+
+Independent Python verifier | exit 0
+basis [2, 2, 2]
+basis [3, 4, 4]
+basis [4, 11, 10]
+basis [5, 34, 28]
+basis [6, 156, 94]
+basis [7, 1044, 366]
+basis [8, 12346, 1566]
+basis [9, 274668, 6140]
+bases passed
+pools passed
+roots passed
+caps passed
+simplex passed
+anchors passed
+quantitative passed
+supporting passed
+small_critical passed
+revision_five passed
+negative_controls passed
+
+Lean kernel check | exit 0
+'BorsukAudit.restrict_pool_coloring' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukAudit.phase_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukAudit.cap_amplitude' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukAudit.cap_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BorsukAudit.pool_sound' depends on axioms: [propext, Quot.sound]
+'BorsukAudit.p0_verified' depends on axioms: [propext]
+'BorsukAudit.p35992002560_verified' depends on axioms: [propext]
+'BorsukAudit.p37624766464_verified' depends on axioms: [propext]
+'BorsukAudit.p52756236800_verified' depends on axioms: [propext]
+'BorsukAudit.p52765395712_verified' depends on axioms: [propext]
+
+Input fingerprint for the generated witness export
+f0484fa75d9da22800f8d8b74dccdb39bed8ce66f2e90b5ea2b55206995fc5de  witnesses.json
+
+SHA-256 of the distributed files
+9538a314a6028317b7b6a513602d1ae73247352d992b9930b3e99127b71167b7  BorsukAudit.lean
+1fbb4f95f9fddd0da43f98d996d8e1f2c52d323728a4b31b4db9f663fc53b680  README.md
+1308b9af98c223f99b88b7f53e163cf625901f6dff423a707acfccff65d8eacf  audit-report.md
+452cc544742acf95bc86b691abfb28ab98abdda3c444027f4cb218ed3bad711a  audit-results.json
+aac84355f98ab974312bb6b63fe5496056476bc9669a517dd461701573c24a15  audit_independent.py
+43f345c60ea5581c6651c291303625c1311796d147bae5b2c0dbc42c49b2bb5d  borsuk-r8-audited.md
+bda082d98696c3422c2f92299ef239d103a6a2ddda304adb37881d198c69ef85  borsuk-r8.pdf
+c244e31a8290d2f411ab3648b44e53620dbd81840c2cc99ad9c4eb68b2fa01af  borsuk-r8.tex
+e25d159d59de839ce3fb6ac18f1dcf0fbc6006466c07ffdb19f921ff5cffb55b  gram-certificates.json
+547226edf2bc7dcb9e7cd488efb9525651fe1b822346bcfd83efc5a7266fefab  verify_borsuk_r8.py
+
+Commands for reproducing these runs are in README.md. The two candidate-pool distances directly refuting the all-pairs condition are given in audit-report.md.

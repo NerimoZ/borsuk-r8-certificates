@@ -1,0 +1,527 @@
+{
+  "reference_sha256": "547226edf2bc7dcb9e7cd488efb9525651fe1b822346bcfd83efc5a7266fefab",
+  "witness_sha256": "f0484fa75d9da22800f8d8b74dccdb39bed8ce66f2e90b5ea2b55206995fc5de",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "igraph": "1.0.0",
+    "python-flint": "0.9.0",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0"
+  },
+  "bases": [
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      4,
+      4
+    ],
+    [
+      4,
+      11,
+      10
+    ],
+    [
+      5,
+      34,
+      28
+    ],
+    [
+      6,
+      156,
+      94
+    ],
+    [
+      7,
+      1044,
+      366
+    ],
+    [
+      8,
+      12346,
+      1566
+    ],
+    [
+      9,
+      274668,
+      6140
+    ]
+  ],
+  "pools": {
+    "counts": {
+      "clique_at_most_two": 198,
+      "colored_pools": 8012,
+      "proposed_distance_words": 3544360,
+      "surviving_nonbasis": 76809,
+      "unordered_pool_pairs": 1621590,
+      "distance_four_edges": 536417,
+      "incompatible_pairs": 127346
+    },
+    "highlighted": [
+      {
+        "code": 0,
+        "size": 144,
+        "rank": 8,
+        "edges": 864,
+        "color_count": 9,
+        "squared_distance_counts": {
+          "1": 1800,
+          "2": 5112,
+          "3": 2520,
+          "4": 864
+        },
+        "incompatible_pair": [
+          10,
+          9,
+          "1"
+        ],
+        "positive_minors": [
+          4,
+          12,
+          32,
+          80,
+          192,
+          448,
+          1024,
+          2304
+        ]
+      },
+      {
+        "code": 35992002560,
+        "size": 49,
+        "rank": 8,
+        "edges": 607,
+        "color_count": 9,
+        "squared_distance_counts": {
+          "2": 549,
+          "4": 607,
+          "6": 20
+        },
+        "incompatible_pair": [
+          29,
+          28,
+          "6"
+        ],
+        "positive_minors": [
+          4,
+          7,
+          12,
+          32,
+          80,
+          80,
+          40,
+          20
+        ]
+      },
+      {
+        "code": 37624766464,
+        "size": 59,
+        "rank": 8,
+        "edges": 772,
+        "color_count": 9,
+        "squared_distance_counts": {
+          "1": 15,
+          "2": 684,
+          "3": 138,
+          "4": 772,
+          "5": 72,
+          "6": 30
+        },
+        "incompatible_pair": [
+          25,
+          23,
+          "6"
+        ],
+        "positive_minors": [
+          4,
+          12,
+          20,
+          32,
+          80,
+          60,
+          40,
+          20
+        ]
+      },
+      {
+        "code": 52756236800,
+        "size": 49,
+        "rank": 8,
+        "edges": 607,
+        "color_count": 9,
+        "squared_distance_counts": {
+          "2": 549,
+          "4": 607,
+          "6": 20
+        },
+        "incompatible_pair": [
+          29,
+          28,
+          "6"
+        ],
+        "positive_minors": [
+          4,
+          12,
+          20,
+          52,
+          84,
+          71,
+          40,
+          20
+        ]
+      },
+      {
+        "code": 52765395712,
+        "size": 49,
+        "rank": 8,
+        "edges": 607,
+        "color_count": 9,
+        "squared_distance_counts": {
+          "2": 549,
+          "4": 607,
+          "6": 20
+        },
+        "incompatible_pair": [
+          29,
+          28,
+          "6"
+        ],
+        "positive_minors": [
+          4,
+          12,
+          20,
+          52,
+          44,
+          71,
+          40,
+          20
+        ]
+      }
+    ]
+  },
+  "roots": {
+    "axis_orbits": [
+      [
+        [
+          0
+        ],
+        8,
+        57
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        28,
+        78
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        56,
+        77
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        14,
+        53
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        56,
+        68
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        56,
+        50
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        28,
+        37
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        8,
+        28
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        1,
+        22
+      ]
+    ],
+    "splits": [
+      [
+        [
+          0,
+          1
+        ],
+        2,
+        78,
+        3072,
+        64,
+        48
+      ],
+      [
+        [
+          0,
+          1
+        ],
+        24,
+        71,
+        48,
+        12,
+        4
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        7,
+        77,
+        768,
+        48,
+        16
+      ],
+      [
+        [
+          0,
+          1,
+          2
+        ],
+        23,
+        67,
+        16,
+        8,
+        2
+      ],
+      [
+        [
+          0,
+          1,
+          2,
+          4
+        ],
+        6,
+        68,
+        384,
+        32,
+        12
+      ]
+    ],
+    "leaves": 14,
+    "root_inner_products": {
+      "-4": 120,
+      "0": 15120,
+      "2": 6720,
+      "-2": 6720
+    }
+  },
+  "caps": {
+    "exact_overlap_lower_bound": "601/1200",
+    "case_bounds": [
+      "143/21025",
+      "231/42050",
+      "31/1000",
+      "3633/50000"
+    ],
+    "grid_vectors": 1587600,
+    "grid_minimum": 0.5243757431629011,
+    "local_search_minimum": 0.5202314002141963
+  },
+  "simplex": {
+    "types": 54,
+    "pairs": 1485,
+    "exceptional": 3,
+    "open_cones": 2445,
+    "max_depth": 6,
+    "radical_tests": 4446,
+    "special_supports": 126
+  },
+  "anchors": {
+    "eight_anchor_pools": {
+      "0": 624,
+      "1": 3872,
+      "2": 752,
+      "3": 736,
+      "5": 1200,
+      "17": 1312,
+      "33": 682,
+      "41": 780,
+      "57": 680
+    },
+    "seven_anchor_types": 20,
+    "planar": 42,
+    "seven_anchor_census": {
+      "7": 249,
+      "positions": 58467,
+      "pools": 262,
+      "8": 5,
+      "9": 7,
+      "hard": 1
+    },
+    "largest": 2213
+  },
+  "quantitative": {
+    "points": 28,
+    "pairs": 378,
+    "rank": 8,
+    "bottleneck_squared": 857606308611,
+    "diameter_squared": 1000001796601,
+    "maximal_short_classes": 50,
+    "exact_cover_9": false,
+    "MILP_minimum": 10
+  },
+  "supporting": {
+    "srg_rows": [
+      [
+        16,
+        9,
+        4,
+        6,
+        6
+      ],
+      [
+        21,
+        10,
+        3,
+        6,
+        6
+      ],
+      [
+        25,
+        16,
+        9,
+        12,
+        8
+      ],
+      [
+        27,
+        10,
+        1,
+        5,
+        6
+      ],
+      [
+        28,
+        9,
+        0,
+        4,
+        6
+      ],
+      [
+        28,
+        15,
+        6,
+        10,
+        7
+      ],
+      [
+        36,
+        21,
+        10,
+        15,
+        8
+      ]
+    ],
+    "cubic_labeled": [
+      19355,
+      35
+    ],
+    "cube_pairs": 32640,
+    "binary_codes": 200787,
+    "eligible_binary_codes": 30,
+    "ternary_codes": 212,
+    "pentagon_rank": 8,
+    "31gon_numeric_contact_counts": [
+      2976,
+      1085,
+      31
+    ],
+    "five_clique_size_patterns": 330
+  },
+  "small_critical": {
+    "1": 1,
+    "graphs": 1252,
+    "2": 1,
+    "3": 3,
+    "4": 9,
+    "5": 2,
+    "6": 1,
+    "7": 1
+  },
+  "revision_five": {
+    "fractional_chromatic": "121/14",
+    "required_edges": 272,
+    "contraction_states": 719,
+    "terminal_states": {
+      "ten_clique": 123
+    },
+    "sparse_edges": 234,
+    "clique_number": 7,
+    "maximum_cliques": 4,
+    "nine_color_search_states": 7594,
+    "edge_deletions": 234,
+    "refined_bottleneck_squared": 8576825376162369,
+    "refined_diameter_squared": 10000000189461839
+  },
+  "negative_controls": [
+    "removed distance word",
+    "merged colors on a known distance-four edge",
+    "removed an exported distance-four edge",
+    "noninteger color label"
+  ],
+  "lean_gram_matrices_matched": 5
+}
