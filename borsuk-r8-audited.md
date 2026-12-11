@@ -592,6 +592,8 @@ The accompanying primary verifier uses the Python standard library. Its optional
 
 The accompanying Lean file proves the spectral polynomial identities and endpoint arithmetic, the restriction of a pool coloring to compatible subsets, and the normalized real cap inequalities and degree bounds for the phases. It kernel-checks the four exceptional pool colorings and the 144-vertex pool in explicit weighted Euclidean coordinates. The full classification of configurations, Gallai's graph argument, the geometric reductions, and the full finite census have their proofs in this article and the Python certificates. The audit report gives the precise formal coverage and source versions. The accompanying README gives the reproduction commands.
 
+**Acknowledgment and license.** I developed this work together with Astra 6.2, an AI language model. This article is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Credit: NerimoZ. The verification code is available under the MIT License at <https://github.com/NerimoZ/borsuk-r8-certificates>.
+
 ## References
 
 [1] A. Bondarenko, *On Borsuk’s conjecture for two-distance sets*, Discrete & Computational Geometry 51 (2014), 509–515. <https://doi.org/10.1007/s00454-014-9579-4>

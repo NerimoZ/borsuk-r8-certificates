@@ -6,6 +6,12 @@ Other nine-part results cover positive-diameter subsets of the first E₈ shell,
 
 Astra 6.2 and I developed this work together. The release includes two reproducible Python verifiers. The second reconstructs the basis classes and candidate pools independently and checks the witnesses exported by the first. The accompanying Lean file was checked with Lean 4.19.0 and mathlib v4.19.0. It covers five explicit pool colorings and selected lemmas.
 
+## Licenses
+
+The article (PDF, LaTeX and Markdown versions) is licensed under [Creative Commons Attribution 4.0 International](LICENSE-CC-BY-4.0.txt). Credit NerimoZ, link to the license and indicate any changes.
+
+Both Python verifiers and the Lean source are licensed under the [MIT License](LICENSE-MIT.txt). Keep the copyright and permission notices when redistributing copies or substantial portions of this code.
+
 ## Files
 
 | File | Contents |
